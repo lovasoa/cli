@@ -1,5 +1,5 @@
 {
-  ".": "11.12.1",
+  ".": "11.13.0-pre.0.0",
   "workspaces/arborist": "9.4.2",
   "workspaces/libnpmaccess": "10.0.3",
   "workspaces/libnpmdiff": "8.1.5",
